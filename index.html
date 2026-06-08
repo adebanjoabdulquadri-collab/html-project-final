@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HTML Project Final</title>
+  </head>
+  <body>
+    <!-- Tech learn Academy -->
+    <h1>TechLearn Academy</h1>
+    <p>
+      Learn <strong>Programming </strong>, <strong>Web Development</strong>, and
+      <strong>Digital Skills</strong> from industry professionals.
+    </p>
+    <img src="./image/academy 1.png" alt="Techlearn Academy" width="900" />
+    <hr />
+    <!-- Website Navigation -->
+    <h2>Website Navigation</h2>
+    <!-- Links -->
+    <ul>
+      <li>
+        <a href="#about">About Us</a>
+      </li>
+      <li>
+        <a href="#courses">Courses</a>
+      </li>
+      <li>
+        <a href="#video">Video Lessons</a>
+      </li>
+      <li>
+        <a href="#podcast">Tech podcast</a>
+      </li>
+      <li>
+        <a href="#instructors">Instructors</a>
+      </li>
+
+      <li>
+        <a href="#enroll">Enrollment</a>
+      </li>
+      <li>
+        <a href="#contact">Contact</a>
+      </li>
+    </ul>
+    <hr />
+    <!-- about section -->
+    <section id="about">
+      <h2>About TechLearn Academy</h2>
+      <p>
+        TechLearn Academy is an online learning platform dedicated to helping
+        students build valuable technology skills. <br />
+        <br />
+        Our courses are designed for
+        <em>beginners, intermediate learners</em>,and aspiring software
+        developers.
+      </p>
+      <hr />
+    </section>
+
+    <section id="courses">
+      <h2>Available Courses</h2>
+      <!-- Table -->
+      <table border="1" cellpadding="10">
+        <th>Course</th>
+        <th>Duration</th>
+        <th>Level</th>
+        <th>Price</th>
+        <tr>
+          <td>HTML Fundamentals</td>
+          <td>4 Weeks</td>
+          <td>Beginner</td>
+          <td>50$</td>
+        </tr>
+        <tr>
+          <td>CSS Mastery</td>
+          <td>6 Weeks</td>
+          <td>Beginner</td>
+          <td>70$</td>
+        </tr>
+        <tr>
+          <td>Java Scrript</td>
+          <td>8 Weeks</td>
+          <td>Intermediate</td>
+          <td>100$</td>
+        </tr>
+        <tr>
+          <td>React Development</td>
+          <td>10 Weeks</td>
+          <td>Advanced</td>
+          <td>150$</td>
+        </tr>
+      </table>
+    </section>
+    <hr />
+    <section id="video">
+      <h2>Featured Video Lessons</h2>
+      <h3>Introduction to HTML</h3>
+      <video controls width="700">
+        <source src="./video/002 What is HTML.mp4" type="video/mp4" />
+      </video>
+    </section>
+    <br />
+    <br />
+    <h3>HTML Forms Tutorial</h3>
+    <video controls width="700">
+      <source src="./video/video1.mp4" type="video/ogg" />
+    </video>
+    <hr />
+    <section id="podcast">
+      <h2>Technology Podcast</h2>
+      <p>
+        Listen to our weekly technology discussions. <br />
+        <br />
+        <audio controls>
+          <source src="./audio/audio.mp4" type="audio/ogg" />
+        </audio>
+      </p>
+    </section>
+    <hr />
+    <section id="instructors">
+      <h2>Meet Our Instructor</h2>
+      <img src="./image/instructor1.png" alt="" width="250" />
+      <br />
+      <h3>John Smith</h3>
+      <p>Senior Frontend Engineer with <strong>10 years</strong> experience.</p>
+      <img src="./image/instructor2.png" alt="" width="250" />
+      <h3>Sarah Johnson</h3>
+      <p>Full Stack Developer and Technical Mentor.</p>
+    </section>
+    <hr />
+    <h2>Skills You Will Learn</h2>
+    <ul>
+      <li>HTML</li>
+      <li>CSS</li>
+      <li>Javascript</li>
+      <li>React</li>
+      <li>Git & Github</li>
+      <li>Responsive Design</li>
+    </ul>
+    <hr />
+    <section id="enroll">
+      <h2>Course Enrollment Form</h2>
+      <!-- Form -->
+    </section>
+
+    <form action="">
+      <!-- Label for Name -->
+      <label for="Name"> Full Name</label>
+
+      <br />
+      <!-- input "text"  placeholder"Enter  full name"-->
+      <input type="text" name="Name" placeholder="" /><br /><br />
+      <!-- Label for email -->
+      <label for="Email:"> Email Address</label> <br />
+
+      <input type="text" name="Name" placeholder="" /><br /><br />
+      <!-- Label for Phone number -->
+      <label for="Phone Number"> Phone number </label>
+      <br /><input type="Phone Number" name="Phone Number" placeholder="" />
+      <br />
+      <br />
+      <label>Date of Birth</label><br />
+
+      <input
+        type="date"
+        name="appointment_date"
+        min="2026-05-04"
+        max="2026-12-31"
+      />
+      <br />
+      <br />
+
+      <label> select course</label><br />
+
+      <select name="department">
+        <!-- option value=""--choose department -->
+        <option>HTML Fundamental</option>
+        <option>CSS Mastery</option>
+        <option>Java Script</option>
+        <option>React Development</option>
+        <br /><br /><br /></select
+      ><br /><br />
+      <label>Learning Experience</label> <br />
+      <!-- Inpute type "radio" name"gender" Value="male"  -->
+      <input type="radio" name="gender" value="male" />Beginner
+      <input type="radio" name="gender" value="female" />Intermediate
+      <input type="radio" name="gender" value="male" />Advanced <br /><br />
+      <!-- label for select department -->
+      <!-- label for Describe Your Condition -->
+      <label>Why do you want to join?</label><br />
+      <!-- textarea name="condition" rows="5" cols="50" -->
+      <textarea name="condition" rows="6" cols="40"></textarea><br /><br />
+      <!-- Button -->
+      <button>Enroll now</button>
+    </form>
+
+    <hr />
+    <h2>Useful Resources</h2>
+    <ol>
+      <li>
+        <a href="https://developer.mozilla.org/" target="_blank"
+          >MDN Documentation</a
+        >
+      </li>
+      <li>
+        <a href="https://www.w3schools.com/" target="_blank">W3Schools</a>
+      </li>
+      <li><a href="https://github.com/" target="_blank">GitHub</a></li>
+    </ol>
+    <hr />
+    <section id="contact">
+      <h2>Contact Us</h2>
+      Email: support@techlearnacademy.com <br />
+      Phone: +234 (555) 123-4567 <br />
+      Address: 25 Innovation Street, Tech City, Epe Lagos, Nigeria. <br />
+      <br />
+      © 2026 TechLearn Academy. All Rights Reserved.
+      <br />
+      <br />
+    </section>
+  </body>
+</html>
